@@ -1,0 +1,27 @@
+{
+  "header": {
+    "title": "Welcome to Our Website",
+    "imageUrl": "https://res.cloudinary.com/dhmvypjfv/image/upload/v1767771754/internship-evaluation/xwzdq4bdrm2bloers5fo.png"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Home",
+        "url": "/"
+      },
+      {
+        "label": "About",
+        "url": "/about"
+      },
+      {
+        "label": "Contact",
+        "url": "/contact"
+      }
+    ]
+  },
+  "footer": {
+    "email": "arshathofficial31@gmail.com",
+    "phone": "075 8229303",
+    "address": "Kandy"
+  }
+}
